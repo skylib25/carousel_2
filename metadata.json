@@ -1,0 +1,5 @@
+{
+  "name": "InstaAudio Carousel Generator",
+  "description": "A React application visualizing a 6-slide Instagram carousel about Audio Quality mistakes, built with Tailwind CSS.",
+  "requestFramePermissions": []
+}
